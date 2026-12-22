@@ -3,9 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Manager Dashboard | Jugaad 360</title>
 </head>
 <body>
-    
+    <main class="container py-5">
+        <h1>Manager Dashboard</h1>
+        <p class="lead">Manage workers, customer requests, and service records.</p>
+        <div class="row g-4 mb-4">
+            <div class="col-md-4"><div class="card text-center"><div class="card-body"><h2 class="h5">Pending Requests</h2><p class="display-6">0</p></div></div></div>
+            <div class="col-md-4"><div class="card text-center"><div class="card-body"><h2 class="h5">Active Workers</h2><p class="display-6">0</p></div></div></div>
+            <div class="col-md-4"><div class="card text-center"><div class="card-body"><h2 class="h5">Completed Jobs</h2><p class="display-6">0</p></div></div></div>
+        </div>
+        <section class="card">
+            <div class="card-body">
+                <h2 class="h4">Management actions</h2>
+                <div class="d-flex flex-wrap gap-2">
+                    <a class="btn btn-primary" href="registration.html">Register Worker</a>
+                    <a class="btn btn-outline-primary" href="verification.html">Verify Worker</a>
+                    <a class="btn btn-outline-primary" href="paymentworkrecord.html">Review Payments</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

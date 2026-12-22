@@ -3,29 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Payment Work Records | Jugaad 360</title>
 </head>
 <body>
-    <table>
-        <tr>
-            <th>Payment ID</th>
-            <th>Amount</th>
-            <th>Date</th>
-            <th>Status</th>
-        </tr>
-        <tr>
-            <td>na</td>
-            <td>na</td>
-            <td>na</td>
-            <td>na</td>
-        </tr>
-        <tr>
-            <td>na</td>
-            <td>na</td>
-            <td>na</td>
-            <td>na</td>
-        </tr>
-        <!-- Add more rows as needed -->
-    
+    <main class="container py-5">
+        <h1>Payment Work Records</h1>
+        <p class="lead">Review payment activity and current status.</p>
+        <div class="table-responsive">
+            <table class="table table-striped table-bordered align-middle">
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col">Payment ID</th>
+                        <th scope="col">Amount</th>
+                        <th scope="col">Date</th>
+                        <th scope="col">Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td colspan="4" class="text-center text-muted">No payment records available.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <a class="btn btn-primary" href="pay.html">Make a Payment</a>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

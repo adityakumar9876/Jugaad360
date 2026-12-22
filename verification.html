@@ -3,15 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Worker Verification | Jugaad 360</title>
 </head>
 <body>
-    <form action="verification.html" method="post">
-        <label for="username">Username:</label>
-        <input type="text" id="username" name="username" required><br><br>
-        <label for="password">Password:</label>
-        <input type="password" id="password" name="password" required><br><br>
-        <input type="submit" value="Login">
-    
+    <main class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-md-7 col-lg-6">
+                <div class="card">
+                    <div class="card-body">
+                        <h1 class="h3 card-title">Worker Verification</h1>
+                        <p>Enter the worker's registration details for identity verification.</p>
+                        <form>
+                            <div class="mb-3">
+                                <label for="verificationId" class="form-label">Worker ID</label>
+                                <input type="text" class="form-control" id="verificationId" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="identityType" class="form-label">Identity document</label>
+                                <select class="form-select" id="identityType" required>
+                                    <option value="">Choose a document</option>
+                                    <option>Aadhaar card</option>
+                                    <option>Passport</option>
+                                    <option>Driving licence</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="identityNumber" class="form-label">Document number</label>
+                                <input type="text" class="form-control" id="identityNumber" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Verify Worker</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

@@ -3,9 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Worker Dashboard | Jugaad 360</title>
 </head>
 <body>
-    
+    <nav class="navbar navbar-expand-xl navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Jugaad 360</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#workerNavigation" aria-controls="workerNavigation" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="workerNavigation">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                    <li class="nav-item"><a class="nav-link" href="verification.html">Verification</a></li>
+                    <li class="nav-item"><a class="nav-link" href="paymentworkrecord.html">Payment Work Record</a></li>
+                    <li class="nav-item"><a class="nav-link" href="store.html">Store</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contract.html">Contract</a></li>
+                    <li class="nav-item"><a class="nav-link" href="customerpage.html">Customer Page</a></li>
+                    <li class="nav-item"><a class="nav-link" href="manager.html">Manager Section</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pay.html">Pay</a></li>
+                    <li class="nav-item"><a class="nav-link" href="registration.html">Registration</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-5">
+        <h1>Worker Dashboard</h1>
+        <p class="lead">View available jobs and manage your work status.</p>
+        <div class="row g-4">
+            <div class="col-md-6">
+                <section class="card h-100">
+                    <div class="card-body">
+                        <h2 class="h4 card-title">Available Jobs</h2>
+                        <p class="card-text">New customer requests will appear here.</p>
+                        <a class="btn btn-primary" href="customerpage.html">View Requests</a>
+                    </div>
+                </section>
+            </div>
+            <div class="col-md-6">
+                <section class="card h-100">
+                    <div class="card-body">
+                        <h2 class="h4 card-title">Work Status</h2>
+                        <p class="card-text">No jobs are currently assigned.</p>
+                        <a class="btn btn-outline-primary" href="paymentworkrecord.html">View Payment Records</a>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

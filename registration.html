@@ -3,9 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Worker Registration | Jugaad 360</title>
 </head>
 <body>
-    
+    <main class="container py-5">
+        <h1>Worker Registration</h1>
+        <p class="lead">Register to offer professional services through Jugaad 360.</p>
+        <form class="card card-body">
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <label for="workerFullName" class="form-label">Full name</label>
+                    <input type="text" class="form-control" id="workerFullName" required>
+                </div>
+                <div class="col-md-6">
+                    <label for="workerPhone" class="form-label">Phone number</label>
+                    <input type="tel" class="form-control" id="workerPhone" required>
+                </div>
+                <div class="col-md-6">
+                    <label for="workerService" class="form-label">Primary service</label>
+                    <select class="form-select" id="workerService" required>
+                        <option value="">Choose a service</option>
+                        <option>Household chores</option>
+                        <option>Construction</option>
+                        <option>Plumbing</option>
+                        <option>Electrical work</option>
+                        <option>Cleaning</option>
+                    </select>
+                </div>
+                <div class="col-md-6">
+                    <label for="workerExperience" class="form-label">Experience in years</label>
+                    <input type="number" class="form-control" id="workerExperience" min="0" required>
+                </div>
+                <div class="col-12">
+                    <label for="workerAddress" class="form-label">Address</label>
+                    <textarea class="form-control" id="workerAddress" rows="3" required></textarea>
+                </div>
+            </div>
+            <button type="submit" class="btn btn-primary mt-4">Submit Registration</button>
+        </form>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
